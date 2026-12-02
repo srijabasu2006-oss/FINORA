@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FINORA — an educational dashboard for exploring India's NSE and BSE stock markets.">
+    <meta name="theme-color" content="#f5f8f7">
+
+    <title>FINORA | Indian Market Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="#dashboard" class="brand" aria-label="FINORA home">
+            <span class="brand-icon" aria-hidden="true">F</span>
+            <span>
+                <strong>FINORA</strong>
+                <small>MARKET INTELLIGENCE</small>
+            </span>
+        </a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="side-nav" aria-label="Main navigation">
+            <a href="#dashboard" class="nav-link active">Overview</a>
+            <a href="#markets" class="nav-link">Markets</a>
+            <a href="#explore" class="nav-link">Explore Stocks</a>
+            <a href="#watchlist" class="nav-link">Watchlist</a>
+            <a href="#analytics" class="nav-link">Analytics</a>
+            <a href="#news" class="nav-link">Market Insights</a>
+            <a href="#learn" class="nav-link">Learn</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="market-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <div>
+                    <strong>Demo environment</strong>
+                    <small>Illustrative sample data</small>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <span class="avatar" aria-hidden="true">F</span>
+                <div>
+                    <strong>Guest User</strong>
+                    <small>Personal dashboard</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <div class="main-area">
+
+        <header class="topbar">
+            <button class="menu-toggle" id="menuToggle"
+                    type="button" aria-label="Open navigation"
+                    aria-controls="sidebar" aria-expanded="false">
+                ☰
+            </button>
+
+            <p class="breadcrumb">Workspace <span>/</span> Overview</p>
+
+            <div class="topbar-actions">
+                <span class="exchange-tag">NSE / BSE</span>
+                <button class="icon-button" id="motionButton"
+                        type="button" aria-pressed="false"
+                        aria-label="Pause background animation">
+                    ◌
+                </button>
+                <span class="top-avatar" aria-label="Guest account">F</span>
+            </div>
+        </header>
+
+        <main class="content" id="dashboard">
+
+            <section class="welcome-section" aria-labelledby="welcomeTitle">
+                <div>
+                    <p class="eyebrow">MARKET DASHBOARD</p>
+                    <h1 id="welcomeTitle">Good to see you.</h1>
+                    <p class="welcome-text">
+                        Explore the Indian markets. Understand every move.
+                    </p>
+                </div>
+
+                <div class="date-display">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    EDUCATIONAL DEMO
+                </div>
+            </section>
+
+            <aside class="demo-notice" aria-label="Data disclaimer">
+                <span aria-hidden="true">ⓘ</span>
+                <p>
+                    FINORA currently displays illustrative sample prices
+                    and chart movements. These are not live NSE or BSE quotes.
+                </p>
+            </aside>
+
+            <section class="section-block" id="markets"
+                     aria-labelledby="marketTitle">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">INDIAN EXCHANGES</p>
+                        <h2 id="marketTitle">Market overview</h2>
+                    </div>
+                    <span class="subtle-text">Sample index data</span>
+                </div>
+
+                <div class="index-grid">
+                    <article class="index-card">
+                        <div class="card-top">
+                            <span class="index-name">NIFTY 50</span>
+                            <span class="index-symbol">NSE</span>
+                        </div>
+                        <h3>24,850.50</h3>
+                        <p class="positive">+185.25 (+0.75%)</p>
+                        <div class="mini-chart green-chart" aria-hidden="true">
+                            <svg viewBox="0 0 220 55">
+                                <polyline points="0,42 25,35 45,39 70,22 95,30 120,15 145,23 170,10 195,15 220,4"/>
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="index-card">
+                        <div class="card-top">
+                            <span class="index-name">SENSEX</span>
+                            <span class="index-symbol">BSE</span>
+                        </div>
+                        <h3>81,450.20</h3>
+                        <p class="positive">+420.80 (+0.52%)</p>
+                        <div class="mini-chart green-chart" aria-hidden="true">
+                            <svg viewBox="0 0 220 55">
+                                <polyline points="0,40 25,32 50,36 75,20 100,27 125,12 150,18 175,8 200,15 220,5"/>
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="index-card">
+                        <div class="card-top">
+                            <span class="index-name">BANK NIFTY</span>
+                            <span class="index-symbol">NSE</span>
+                        </div>
+                        <h3>52,340.75</h3>
+                        <p class="negative">-120.40 (-0.23%)</p>
+                        <div class="mini-chart red-chart" aria-hidden="true">
+                            <svg viewBox="0 0 220 55">
+                                <polyline points="0,8 25,15 50,10 75,28 100,18 125,35 150,25 175,40 200,32 220,48"/>
+                            </svg>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section-block" id="analytics"
+                     aria-labelledby="analyticsTitle">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">MARKET PERFORMANCE</p>
+                        <h2 id="analyticsTitle">Market trends</h2>
+                    </div>
+
+                    <div class="time-filters" aria-label="Chart time range">
+                        <button class="time-button active" data-range="1D" aria-pressed="true">1D</button>
+                        <button class="time-button" data-range="1W" aria-pressed="false">1W</button>
+                        <button class="time-button" data-range="1M" aria-pressed="false">1M</button>
+                        <button class="time-button" data-range="1Y" aria-pressed="false">1Y</button>
+                    </div>
+                </div>
+
+                <article class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <span class="subtle-text">NIFTY 50 · SAMPLE DATA</span>
+                            <h3 id="chartValue">24,850.50</h3>
+                        </div>
+                        <span class="positive">+0.75%</span>
+                    </div>
+
+                    <div class="chart-area">
+                        <svg id="marketChart" viewBox="0 0 700 230"
+                             preserveAspectRatio="none"
+                             role="img"
+                             aria-label="Illustrative NIFTY 50 sample trend">
+                            <defs>
+                                <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#21b889" stop-opacity=".25"/>
+                                    <stop offset="100%" stop-color="#21b889" stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+                            <path id="chartAreaFill"
+                                  d="M0 180 L70 150 L140 165 L210 110 L280 130 L350 85 L420 105 L490 60 L560 85 L630 35 L700 45 L700 230 L0 230 Z"
+                                  fill="url(#chartFill)"/>
+                            <polyline id="chartLine"
+                                      points="0,180 70,150 140,165 210,110 280,130 350,85 420,105 490,60 560,85 630,35 700,45"
+                                      fill="none" stroke="#07976b"
+                                      stroke-width="3" stroke-linecap="round"
+                                      stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+
+                    <div class="chart-labels" aria-hidden="true">
+                        <span>09:15</span><span>11:00</span>
+                        <span>13:00</span><span>15:30</span>
+                    </div>
+                </article>
+            </section>
+
+            <section class="section-block" id="explore"
+                     aria-labelledby="exploreTitle">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">EQUITY SCREENER</p>
+                        <h2 id="exploreTitle">Explore stocks</h2>
+                    </div>
+
+                    <label class="search-box">
+                        <span aria-hidden="true">⌕</span>
+                        <input type="search" id="stockSearch"
+                               placeholder="Search companies..."
+                               aria-label="Search companies by name, symbol or exchange">
+                    </label>
+                </div>
+
+                <div class="stock-table-wrap">
+                    <table class="stock-table">
+                        <caption class="visually-hidden">
+                            Illustrative company stock prices and percentage changes
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Company</th>
+                                <th scope="col">Symbol</th>
+                                <th scope="col">Exchange</th>
+                                <th scope="col">Price (₹)</th>
+                                <th scope="col">Change</th>
+                                <th scope="col">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="stockTableBody"></tbody>
+                    </table>
+                    <p class="empty-message" id="emptyMessage" role="status">
+                        No matching stocks found.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section-block" id="watchlist"
+                     aria-labelledby="watchlistTitle">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR COLLECTION</p>
+                        <h2 id="watchlistTitle">My watchlist</h2>
+                    </div>
+                    <span class="watch-count" id="watchCount" aria-live="polite">0 stocks</span>
+                </div>
+                <div class="watchlist-grid" id="watchlistGrid"></div>
+            </section>
+
+            <section class="section-block" id="news"
+                     aria-labelledby="newsTitle">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">MARKET KNOWLEDGE</p>
+                        <h2 id="newsTitle">Market insights</h2>
+                    </div>
+                </div>
+
+                <div class="news-grid">
+                    <article class="news-card">
+                        <span class="news-category">MARKET BASICS</span>
+                        <h3>Understanding the NIFTY 50</h3>
+                        <p>Learn how a major Indian market index represents selected listed companies.</p>
+                        <span class="news-meta">FINORA LEARNING</span>
+                    </article>
+
+                    <article class="news-card">
+                        <span class="news-category">EXCHANGES</span>
+                        <h3>NSE vs BSE: What's the difference?</h3>
+                        <p>Explore the role of India's two major stock exchanges.</p>
+                        <span class="news-meta">FINORA LEARNING</span>
+                    </article>
+
+                    <article class="news-card">
+                        <span class="news-category">EDUCATION</span>
+                        <h3>What makes a stock move?</h3>
+                        <p>Understand how demand, supply and company performance affect prices.</p>
+                        <span class="news-meta">FINORA LEARNING</span>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section-block" id="learn"
+                     aria-labelledby="learnTitle">
+                <div class="learning-banner">
+                    <div>
+                        <p class="eyebrow">FINORA LEARNING</p>
+                        <h2 id="learnTitle">Invest in your knowledge.</h2>
+                        <p>Explore financial terminology and market concepts through simple educational content.</p>
+                    </div>
+                    <a href="#news" class="primary-button">Explore learning</a>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 FINORA. Educational project.</p>
+            <p>Illustrative data only · Not investment advice.</p>
+        </footer>
+    </div>
+</div>
+</body>
+</html>
