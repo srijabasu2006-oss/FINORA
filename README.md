@@ -1,8 +1,8 @@
-https://srijabasu2006-oss.github.io/FINORA/
+
 # FINORA — Indian Stock Market Dashboard
 
 FINORA is a responsive educational dashboard focused on the Indian stock market.
-
+https://srijabasu2006-oss.github.io/FINORA/
 ## Features
 - Market overview
 - NIFTY 50, SENSEX and BANK NIFTY
