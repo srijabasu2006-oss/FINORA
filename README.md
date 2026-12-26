@@ -1,11 +1,6 @@
 # FINORA — Indian Market Intelligence
 
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![SQLite](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+
 
 **FINORA (Indian Market Intelligence)** is an end-to-end, full-stack educational dashboard for exploring India's stock market (**NSE** and **BSE**). Engineered with a decoupled client-server architecture, FINORA pairs a responsive, modern frontend interface with a **Node.js & Express** REST API and an embedded **SQLite** relational database for persistent watchlist management.
 
